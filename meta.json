@@ -10,6 +10,15 @@
                 "generic": "https://github.com/ClashconD/MC-PlusUltra/archive/refs/tags/v0.7.1-alpha.1.zip"
             }
         }
+    },
+    {
+        "id": "0.7.2",
+        "releasedAt": 209384093820,
+        "promotions": {
+            "downloads": {
+                "generic": "https://github.com/ClashconD/MC-PlusUltra/archive/refs/tags/v0.7.1-alpha.1.zip"
+            }
+        }
     }
   ]
 }
